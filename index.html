@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instant Portfolio Generator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container-fluid py-4 px-md-5">
+        <header class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom border-light-divider">
+            <div class="d-flex align-items-center">
+                <div class="icon-circle me-3"><i class="fa-solid fa-palette text-white fs-4"></i></div>
+                <div>
+                    <h1 class="h3 mb-0 fw-bold text-dark">Portfolio Builder</h1>
+                    <small class="text-secondary">Generate responsive developer pages instantly</small>
+                </div>
+            </div>
+            <button id="downloadBtn" class="btn btn-primary"><i class="fa-solid fa-download me-2"></i>Download index.html</button>
+        </header>
+
+        <div class="row g-4">
+            <div class="col-lg-5">
+                <div class="card p-4 border-0 shadow-sm mb-4">
+                    <h5 class="fw-bold mb-3 text-primary"><i class="fa-solid fa-user-pen me-2"></i>Personal Info</h5>
+                    <div class="mb-3">
+                        <label class="form-label text-muted small">Full Name</label>
+                        <input type="text" id="pName" class="form-control" value="Manu Rikkumalla">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-muted small">Job Title / Tagline</label>
+                        <input type="text" id="pTitle" class="form-control" value="Cloud & Product Engineer">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-muted small">Bio summary</label>
+                        <textarea id="pBio" class="form-control" rows="3">Passionate about building scalable applications and elegant developer interfaces.</textarea>
+                    </div>
+                </div>
+
+                <div class="card p-4 border-0 shadow-sm mb-4">
+                    <h5 class="fw-bold mb-3 text-primary"><i class="fa-solid fa-briefcase me-2"></i>Theme Options</h5>
+                    <select id="pTheme" class="form-select">
+                        <option value="emerald">Sleek Green / Emerald</option>
+                        <option value="indigo">Classic Blue / Indigo</option>
+                        <option value="cyber">Cyberpunk Dark / Coral</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <h5 class="fw-bold mb-3 text-secondary"><i class="fa-solid fa-desktop me-2"></i>Live Preview Frame</h5>
+                <div class="preview-frame-container shadow-sm">
+                    <iframe id="previewFrame" srcdoc=""></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
